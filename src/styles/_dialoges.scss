@@ -1,0 +1,75 @@
+.complaints-section {
+  padding: 16px 24px;
+  border-bottom: 1px solid #eee;
+
+  &__header {
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+  }
+
+  &__list {
+    max-height: 200px;
+    overflow-y: auto;
+    // @include custom-scrollbar(); // Optional scrollbar styling
+
+    &-item {
+      padding: 8px 12px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid #f0f0f0;
+      background: #f8f8f8;
+      border-radius: 4px;
+      transition: background 0.2s ease;
+
+      &:hover {
+        background: #e3e1e1;
+      }
+
+      .complaint-title {
+        font-weight: 600;
+        color: #222;
+        margin-right: 8px;
+      }
+
+      .complaint-status {
+        font-size: 0.75rem;
+        color: #666;
+      }
+
+      .complaint-description {
+        margin: 4px 0;
+        font-size: 0.9rem;
+        line-height: 1.4;
+        color: #444;
+      }
+
+      .complaint-date {
+        font-size: 0.75rem;
+        color: #888;
+        display: block;
+      }
+    }
+  }
+
+  &__empty {
+    color: #666;
+    font-style: italic;
+    text-align: center;
+    padding: 12px;
+  }
+}
+
+// Optional scrollbar mixin (remove if not needed)
+@mixin custom-scrollbar() {
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+  }
+}

@@ -1,0 +1,122 @@
+@font-face {
+  font-family: 'DAREnglish';
+  /* Choose a name for your font */
+  src: local('DAREnglish'),
+    url('../assets/font/English\ FontMyriadProRegular.otf') format('truetype');
+  /* Path to the file */
+  font-weight: 400;
+  /* Normal */
+  font-style: normal;
+}
+
+
+:root {
+  font-family: 'DAREnglish';
+  line-height: 1.5;
+  font-weight: 400;
+  --font-size: 16px;
+  --primary-color:  #0c416f;
+  --secondary-color:  #dddddd; //
+  --tertiary-color: #7F8A99;
+  // --tertiary-color: #7F8A99;
+  --important-color:#A39168;
+  --white: #ffffff;
+  --light-gray: #96949410;
+  --text-gray: #A39168;
+  // --secondary-color: #A39168;
+
+  --secondary-color-h: 38deg; // Hue
+  --secondary-color-s: 34%; // Saturation
+  --secondary-color-l: 52%; // Lightness (reduce this to darken)
+
+
+  --border-color: #e5e7eb;
+  --hover-bg-color: #f9fafb;
+  --header-bg-color: #f3f4f6;
+  --header-text-color: #111827;
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --complaint-bg: #fee2e2;
+  --complaint-text: #b91c1c;
+  --suggestion-bg: #dcfce7;
+  --suggestion-text: #166534;
+  --neutral-bg: #f3f4f6;
+  --neutral-text: #4b5563;
+  --status-pending-bg: #fef3c7;
+  --status-pending-text: #92400e;
+  --status-inprogress-bg: #dbeafe;
+  --status-inprogress-text: #1e40af;
+  --status-completed-bg: #dcfce7;
+  --status-completed-text: #166534;
+  --status-rejected-bg: #fee2e2;
+  --status-rejected-text: #b91c1c;
+  --action-icon: #9ca3af;
+  --action-icon-hover: #4b5563;
+  --status-cancelled-bg: #ee0707;
+  --status-cancelled-text: #f3eeee;
+
+  --status-submitted-bg: rgb(88, 81, 119);
+  --status-submitted-text: #e6dede;
+
+  --status-assigned-bg: rgb(187, 162, 86);
+  --status-assigned-text: #e6dede;
+
+  --font-color-one:#fff;
+  --font-color-two:#000;
+  --font-color-primary-contrast:#fff;
+  --font-color-secondary-contrast:#969594;
+
+
+--primary-color-a-100: #0c416f;
+--primary-color-a-90: #1c4e7d;
+--primary-color-a-80: #2d5c8a;
+--primary-color-a-70: #3d6998;
+--primary-color-a-60: #4e77a5;
+--primary-color-a-50: #5e84b3;
+--primary-color-a-40: #7794bf;
+--primary-color-a-30: #91a7cc;
+--primary-color-a-20: #acc0d9;
+--primary-color-a-10: #c8d9e6;
+
+
+
+/* Primary Color B - Deep Metal Gold (#a09765) */
+--primary-color-b-100: #a09765;
+--primary-color-b-90: #a9a174;
+--primary-color-b-80: #b3ac84;
+--primary-color-b-70: #bcb793;
+--primary-color-b-60: #c6c1a3;
+--primary-color-b-50: #cfccb2;
+--primary-color-b-40: #d9d6c2;
+--primary-color-b-30: #e2e0d1;
+--primary-color-b-20: #ecebe1;
+--primary-color-b-10: #f5f5f0;
+
+/* Primary Color C - Lighthouse Slate (#7F869B) */
+--primary-color-c-100: #7f869b;
+--primary-color-c-90: #8c92a5;
+--primary-color-c-80: #999eaf;
+--primary-color-c-70: #a6aab9;
+--primary-color-c-60: #b3b6c3;
+--primary-color-c-50: #bfc2cd;
+--primary-color-c-40: #cccfd7;
+--primary-color-c-30: #d9dbe1;
+--primary-color-c-20: #e5e7eb;
+--primary-color-c-10: #f2f3f5;
+
+/* Primary Color D - Lighthouse Gray (#969594) */
+--primary-color-d-100: #969594;
+--primary-color-d-90: #a1a09f;
+--primary-color-d-80: #abaaa9;
+--primary-color-d-70: #b6b5b4;
+--primary-color-d-60: #c0c0bf;
+--primary-color-d-50: #cbcac9;
+--primary-color-d-40: #d5d5d4;
+--primary-color-d-30: #e0dfdf;
+--primary-color-d-20: #eaeaea;
+--primary-color-d-10: #f5f4f4;
+
+
+
+
+}

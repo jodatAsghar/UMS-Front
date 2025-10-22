@@ -1,0 +1,412 @@
+@use './mixin' as *;
+
+.dashboard-product-box {
+    background-color: rgb(255 255 255);
+    padding: 1.5rem;
+    margin-left:0.5rem;
+    // margin-right:0.5em;
+    overflow: auto;
+    // border-radius: 10px;
+    box-shadow: 0 0 10px rgb(0 0 0 / 48%);
+    // @include square(100%);
+}
+
+.margin-top-2em {
+    margin-top: 2rem;
+}
+
+
+
+.section-box-chart {
+    background-color: rgb(255 255 255);
+    padding: 0.25rem;
+    margin: 1.5rem 1rem;
+    overflow: auto;
+    @include square(96%);
+    display: flex;
+}
+
+.create-product-btn {
+    // position: fixed;
+    // top: inherit;
+    margin: 10px;
+    // position: fixed;
+    right: 2rem;
+    // top: 2rem;
+    @include square(1.5rem);
+    @include flex(row, center, center, 0);
+    border-radius: 50%;
+    background-color: #242658;
+    color: white;
+    &:hover {
+        opacity: 0.8;
+    }
+}
+
+.table-insertButton {
+    // @include square(2.5rem);
+    @include flex(row, right, 1.0rem);
+    // padding: 0rem 2rem 0rem 1rem;
+    // margin: 1rem;
+    // background: red($color: #950101);
+}
+
+
+
+.product-management-100{
+    width: 100%;
+}
+
+.product-management-50{
+    width: 50%;
+}
+
+.product-management {
+    @include flex(row, center, unset);
+    padding: 1rem;
+    height: inherit;
+
+    > section {
+        overflow-y: auto;
+        width: 100%;
+        height: 85vh;
+        max-width: 500px;
+        box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.216);
+        background-color: white;
+        padding: 5rem;
+        @include flex(column, unset, unset, 1rem);
+        position: relative;
+        border-radius: 5px;
+
+        > h2 {
+            @include heading(2px);
+            text-align: center;
+        }
+
+        > img {
+            @include square(100%);
+            object-fit: cover;
+        }
+
+        > strong {
+            font-weight: 300;
+        }
+
+        > span {
+            position: absolute;
+            right: 2rem;
+            top: 2rem;
+        }
+
+        > p {
+            text-align: center;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        > h3 {
+            text-align: center;
+            font-size: 2rem;
+        }
+    }
+
+    > article {
+        // min-height: 70vh;
+        height:100%;
+        overflow: auto;
+        padding: 2rem;
+        width: 100%;
+        // max-width: 400px;
+        background-color: white;
+        // border-radius: 5px;
+        box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.216);
+
+        > form {
+            @include flex(column, unset, center, 2rem);
+            > h2 {
+                text-transform: uppercase;
+                letter-spacing: 2px;
+            }
+
+            > img {
+                @include square(5rem);
+                object-fit: cover;
+                border-radius: 5px;
+            }
+
+            > div {
+                width: 100%;
+                position: relative;
+                > label {
+                    position: absolute;
+                    left: 0;
+                    top: -1.5rem;
+                }
+
+                > input {
+                    @include inputStyle(
+                        100%,
+                        1rem,
+                        none,
+                        1px solid rgba(13, 13, 13, 0.196)
+                    );
+                    border-radius: 5px;
+                }
+                > select {
+                    @include inputStyle(
+                        100%,
+                        1rem,
+                        none,
+                        1px solid rgba(13, 13, 13, 0.196)
+                    );
+                    // border-radius: 5px;
+                }
+            }
+
+            > button {
+                padding: 1rem;
+                border: none;
+                background: #333c7a;
+                color: white;
+                width: 100%;
+                border-radius: 5px;
+                font-size: 1.1rem;
+                cursor: pointer;
+            }
+            > button:hover {
+                background: #87b0dd;
+            }
+
+        }
+    }
+
+    .shipping-info-card {
+        > h1 {
+            text-align: center;
+            @include heading(2px);
+        }
+        > h5 {
+            margin: 2rem 0 0 0.5rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+        > p {
+            margin: 0.5rem;
+        }
+        > button {
+            margin: 2rem 0;
+            padding: 1rem;
+            border: none;
+            background-color: rgb(5, 107, 224);
+            color: white;
+            width: 100%;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            &:hover {
+                opacity: 0.8;
+            }
+        }
+    }
+}
+
+.transaction-product-card {
+    @include flex(row, unset, center, 1rem);
+
+    > img {
+        @include square(4rem);
+        object-fit: cover;
+        border-radius: 5px;
+    }
+    > span {
+        margin-left: auto;
+    }
+}
+
+
+
+.perfromance-load-button{
+    padding: 1rem;
+    margin-bottom:1em;
+    border: none;
+    background-color:#242658;
+    color: white;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.performance-label{
+    font-size: 14px;
+    font-weight: bold;
+    color: grey;
+}
+
+
+.performacetable-box {
+    background-color: rgb(255, 255, 255);
+    padding: 1.5rem;
+    margin: 1rem 0  rem;
+    overflow: auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.48);
+    height: 96%;
+    width: 96%;
+    @include square(100%);
+    >div{
+        margin-top: 10px;
+        >table{
+            // background:red;
+            // border:1px solid black;
+            >thead{
+                
+                >tr{
+                 
+                    >th{
+                        background: #333c7a;
+                        text-align: center;
+                        color:white;
+                        border: 1px Solid white;
+                        padding: 0.5rem 0.5rem;
+                    }
+                }
+            }
+            >tbody{
+                >tr{
+                    > td:first-child {
+                        background: #b2cc5e;
+                        color: #f2f3f8;
+                       font-weight: bold;
+                       text-align: left;
+                       border-bottom: 1px solid white;
+                    }
+                    >td{
+                        
+                        text-align: center;
+                        padding: 0.25rem;
+                        
+                        
+                        // padding: 0.5rem 0.5rem;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+
+.upload-management {
+    @include flex(row, center, unset);
+    padding: 4rem;
+
+    > section {
+        overflow-y: auto;
+        width: 100%;
+        height: 85vh;
+        max-width: 500px;
+        box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.48);
+        background-color: white;
+        padding: 5rem;
+        @include flex(column, unset, unset, 1rem);
+        position: relative;
+        border-radius: 5px;
+
+        > h2 {
+            @include heading(2px);
+            text-align: center;
+        }
+
+        > img {
+            @include square(100%);
+            object-fit: cover;
+        }
+
+        > strong {
+            font-weight: 300;
+        }
+
+        > span {
+            position: absolute;
+            right: 2rem;
+            top: 2rem;
+        }
+
+        > p {
+            text-align: center;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        > h3 {
+            text-align: center;
+            font-size: 2rem;
+        }
+    }
+
+    > article {
+        min-height: 70vh;
+        padding: 2rem;
+        // width: 100%;
+        width: 400px;
+        background-color: white;
+        border-radius: 5px;
+        box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.216);
+
+        > form {
+            @include flex(column, unset, center, 2rem);
+            > h2 {
+                text-transform: uppercase;
+                letter-spacing: 2px;
+            }
+
+            > img {
+                @include square(5rem);
+                object-fit: cover;
+                border-radius: 5px;
+            }
+
+            > div {
+                width: 100%;
+                position: relative;
+                > label {
+                    position: absolute;
+                    left: 0;
+                    top: -1.5rem;
+                }
+
+                > input {
+                    @include inputStyle(
+                        100%,
+                        1rem,
+                        unset,
+                        1px solid rgba(13, 13, 13, 0.196)
+                    );
+                    border-radius: 5px;
+                }
+                > select {
+                    @include inputStyle(
+                        100%,
+                        1rem,
+                        unset,
+                        1px solid rgba(13, 13, 13, 0.196)
+                    );
+                    // border-radius: 5px;
+                }
+            }
+
+            > button {
+                padding: 1rem;
+                border: none;
+                background: #333c7a;
+                color: white;
+                width: 100%;
+                border-radius: 5px;
+                font-size: 1.1rem;
+                cursor: pointer;
+            }
+            > button:hover {
+                background: #87b0dd;
+            }
+
+        }
+    }
+}

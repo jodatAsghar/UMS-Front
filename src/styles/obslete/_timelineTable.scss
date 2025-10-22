@@ -1,0 +1,197 @@
+// Table Container
+.table-container {
+//   width: 35% !important;
+  overflow-x: auto !important;
+  margin: 1.0rem 0 !important;
+//   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1)!important;
+  border-radius: 8px !important;
+  background-color: #ffffff !important;
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+}
+
+// Main Table
+.financial-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  // font-family: 'DAREnglish';
+  table-layout: fixed !important;
+
+  // Header Row
+  &__header {
+    // background-color: #2c3e50;
+    // color: #ffffff !important;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  // Header Cell
+  &__header-cell {
+    padding: 0.2rem !important;
+    font-weight: 600 !important;
+    text-align: left;
+    //  color: #ffffff !important;
+    text-transform: uppercase;
+    // letter-spacing: 0.5px;
+    font-size: 0.65rem !important;
+    border-bottom: 2px solid #e0e0e0; 
+    text-align: center !important;
+
+    &--right {
+    //   text-align: right;
+    }
+  }
+
+  // Table Body Row
+  &__row {
+    transition: background-color 0.2s ease;
+    border-bottom: 1px solid #e0e0e0;
+
+    &:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    &:hover {
+      background-color: #f0f7ff;
+    }
+
+    &--highlight {
+      background-color: #e3f2fd !important;
+    }
+  }
+
+  // Table Cell
+  &__cell {
+    padding: 0.1rem 0.1rem !important;
+    vertical-align: middle;
+    word-break: break-word;
+    text-align: center !important;
+    font-size: 0.65rem !important;
+
+    &--right {
+    //   text-align: right;
+    }
+
+    &--center {
+      text-align: center;
+    }
+
+    &--date {
+      min-width: 120px;
+      font-weight: 500;
+      color: #2c3e50;
+    }
+
+    &--numeric {
+      // font-family: 'DAREnglish';
+      font-weight: 500 !important;
+    }
+
+    &--planned {
+      color: #3498db !important;
+    }
+
+    &--actual {
+      color: #27ae60 !important; 
+      font-weight: 600;
+    }
+
+    &--forecast {
+      color: #e67e22 !important;
+    }
+
+    &--comment  {
+      color: #7f8c8d !important;
+      font-style: italic !important;
+      max-width: 250px !important;
+      white-space: nowrap !important;
+      overflow: hidden !important;
+      text-overflow: ellipsis !important;
+    }
+  }
+
+  // Action Buttons
+  &__action-cell {
+    width: 120px;
+  }
+
+  &__action-button {
+    padding: 0.5rem ;
+    min-width: auto;
+    margin-right: 0.5rem;
+    transition: all 0.2s ease;
+
+    &:last-child {
+      margin-right: 0;
+    }
+
+    &--edit {
+      color: #2980b9;
+      border-color: #2980b9;
+
+      &:hover {
+        background-color: rgba(41, 128, 185, 0.1);
+      }
+    }
+
+    &--delete {
+      color: #e74c3c;
+      border-color: #e74c3c;
+
+      &:hover {
+        background-color: rgba(231, 76, 60, 0.1);
+      }
+    }
+  }
+}
+
+// Responsive Adjustments
+@media (max-width: 768px) {
+  .financial-table {
+    &__header-cell,
+    &__cell {
+      padding: 0.5rem;
+      font-size: 0.8rem;
+    }
+
+    &__action-cell {
+      width: 90px;
+    }
+  }
+}
+
+// Loading State
+.table-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+// Empty State
+.table-empty {
+  text-align: center;
+  padding: 2rem;
+  color: #7f8c8d;
+  font-style: italic;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+.button-financial{
+    padding: 0px !important;
+    min-width:25px !important;
+    line-height: 0.8rem !important;
+        font-size: 0.575rem!important;
+        text-align: center !important;
+}
+
+.lineChart-content{
+  height: 100%;
+}

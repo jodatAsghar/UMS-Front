@@ -1,0 +1,120 @@
+.unauthorized-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 89vh;
+  background-color: #f5f5f5;
+  padding: 16px;
+}
+
+.unauthorized-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+  padding: 24px;
+  text-align: center;
+}
+
+.svg-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.unauthorized-card svg {
+  width: 120px;
+  height: 120px;
+}
+
+.unauthorized-card h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 16px;
+}
+
+.unauthorized-card p {
+  font-size: 16px;
+  color: #666666;
+  margin-bottom: 24px;
+}
+
+.contact-button {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.contact-button:hover {
+  background-color: #0056b3;
+}
+
+/* SVG Styles */
+.circle-bg {
+  fill: #d1d5db;
+}
+
+.circle-main {
+  fill: #e0f2fe;
+}
+
+.path-dark {
+  fill: #4b5563;
+}
+
+.path-light {
+  fill: #f3f4f6;
+}
+
+.circle-error {
+  fill: #ef4444;
+}
+
+.smile {
+  fill: none;
+  stroke: #ef4444;
+  stroke-width: 2;
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s infinite;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .unauthorized-card svg {
+    width: 160px;
+    height: 160px;
+  }
+
+  .unauthorized-card h1 {
+    font-size: 28px;
+  }
+
+  .unauthorized-card p {
+    font-size: 18px;
+  }
+}

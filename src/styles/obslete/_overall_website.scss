@@ -1,0 +1,209 @@
+.main-container {
+  // overflow-y: auto;
+  overflow: hidden;
+}
+
+.overall-outlet-container {
+    padding: 2em;
+
+}
+
+     #app-logo {
+            background-image: url("../assets/dar-al-riyadh-logo.png");
+            background-size: contain;
+            /* This ensures the image covers the entire background */
+            background-repeat: no-repeat;
+            /* Prevents the image from repeating */
+            background-position: center center;
+            height: 4em;
+            width: 10rem;
+        }
+
+        #app-logo-wrapper {
+            // padding: 10px;
+            // background: #043F5F;
+            background-color: var(--primary-color)
+ 
+        }
+
+// * {
+//   outline: 1px solid #f00 !important;
+//   opacity: 1 !important;
+//   visibility: visible !important;
+// }
+
+.overall-header-web {
+    background: var(--primary-color) ;   //#043f5f;
+    text-align: center;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    >* {
+        font-size: 1.4rem;
+        font-family: math;
+    }
+}
+
+
+.side-panel-fragment{
+    width: 25%;
+    height: 89vh;
+  
+        overflow-y: auto;
+    >div{
+        >h2{
+            text-align: center;
+        }
+    }
+    >#relatedInfo{
+      background: white;
+      padding: 10px;
+      margin: 15px;
+    }
+
+
+}
+
+.category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+}
+
+.category-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+      padding: 0.2rem;
+}
+
+.category-item label {
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.8rem;
+}
+
+
+#deckgl-overlay {
+  pointer-events: none;
+}
+
+.content-part-size{
+  width: 100%;
+  height: 89vh;
+  display: flex;
+}
+
+
+input[type=checkbox] {
+    -webkit-appearance: none;
+    appearance: none;
+    margin: 0;
+    font: inherit;
+    color: currentColor;
+    width: 1.15em;
+    height: 1.15em;
+    border: 0.15em solid currentColor;
+    border-radius: 0.15em;
+    transform: translateY(-0.075em);
+    display: grid;
+    place-content: center;
+    background: var(--font-color-one);
+}
+
+
+.map-editor-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  height: 100%;
+}
+
+.map {
+  width: 100%;
+  height: 500px;
+  border: 1px solid #ccc;
+}
+
+.map-controls {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.map-controls button {
+  padding: 0.5rem 1rem;
+  background-color: #4a6fa5;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.map-controls button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.feature-info {
+  padding: 1rem;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+}
+
+
+
+
+.data-view-page{
+  padding: 1rem;
+}
+
+.theme-button{
+  background-color: #5e6063 !important;
+  color:white !important;
+  border: 1px solid #000000 !important;
+}
+
+.theme-button-mini{
+  font-size: 0.5rem !important;
+}
+
+
+.ownerInfo-addButton-div{
+  display: flex;
+    justify-content: right;
+    padding: 5px;
+  >button{
+        background: #043f5f;
+    color: white;
+  }
+
+}
+
+
+.web-header{
+  background-color:var(--primary-color) !important;
+}
+
+.footer {
+  padding: 16px;
+  background-color: var(--primary-color);
+  color: white;
+  text-align: center;
+}
+
+.footerText {
+  font-size: 0.6rem !important;
+  line-height: 1 !important;;
+}
+
+
+.consulting-service{
+  background-image: url("../assets/dar-al-riyadh-logo.png");
+  min-height: inherit;
+  
+}

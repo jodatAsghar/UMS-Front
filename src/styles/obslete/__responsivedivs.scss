@@ -1,0 +1,127 @@
+.widget-header {
+
+     background:var(--primary-color);
+    padding: 0.1rem;
+    font-size: 1.0rem;
+    text-align: center;
+    color: var(--font-color-one) ;//#CEC2A9;
+    font-weight: 800;
+    margin-bottom: 10px;
+
+}
+
+.widget-header-suffix {
+
+    //  background:black;
+    padding: 0.1rem;
+    font-size: 0.6rem;
+    text-align: center;
+    color: var(--secondary-color) ;//#CEC2A9;
+    font-weight: 800;
+    margin-bottom: 10px;
+
+}
+
+.widget-header-profile{
+       background:var(--primary-color);
+    padding: 0.2rem;
+    font-size: 1rem;
+    text-align: center;
+    color: var(--secondary-color);
+    font-weight: 800;
+    border-bottom: 3px solid var(--secondary-color);
+    // margin-bottom: x;
+
+}
+.responsive-container {
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+  height: 100%;
+  border-radius: 10px;
+  overflow: auto;
+
+  .two-columns {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; // Restored gap for better mobile spacing
+  }
+
+  .column {
+    padding: 20px;
+    background: #f5f5f5;
+    overflow: auto; // Only scroll if content exceeds viewport
+    margin: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    height: auto; // Let height adjust to content
+  }
+
+  /* Desktop styles (side by side) */
+  @media (min-width: 768px) {
+    .two-columns {
+      flex-direction: row;
+      gap: 5px; // Larger gap for desktop
+    }
+
+    .column {
+      flex: 1; // Equal width columns
+      min-height: 0; // Important for proper flex item sizing
+    }
+
+    /* Alternative for fixed ratio columns */
+    /* .column:first-child { flex: 0 0 30%; } */
+    /* .column:last-child { flex: 0 0 70%; } */
+  }
+}
+
+
+
+
+.service-plan-container {
+  padding: 20px;
+  
+  .plan-row {
+    margin-bottom: 20px;
+  }
+  
+  .plan-card, .details-card {
+    padding: 20px;
+    height: 100%;
+  }
+  
+  .plan-item {
+    border-bottom: 1px solid #eee;
+    padding: 16px 0;
+    
+    &:last-child {
+      border-bottom: none;
+    }
+    
+    .feature-list {
+      padding-left: 20px;
+      margin: 8px 0 0;
+      color: #666;
+      
+      li {
+        margin-bottom: 4px;
+      }
+    }
+    
+    .item-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .plan-row {
+      flex-direction: column;
+    }
+    
+    .item-actions {
+      flex-direction: row !important;
+      margin-top: 12px;
+    }
+  }
+}

@@ -1,0 +1,241 @@
+.service-card-container {
+  // font-family: 'Myriad Pro', sans-serif;
+  padding: 10px;
+  max-width: 1400px;
+  margin: 0 auto;
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+
+    h2 {
+      margin: 0;
+      color: var(--primary-color);
+    }
+
+    .refresh-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      button {
+        padding: 5px 5px;
+        background-color: var(--secondary-color);
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+         font-size: 12px !important;
+
+        &:hover {
+          background-color:#A39168;
+        }
+
+        &:disabled {
+          background-color: #cccccc;
+          cursor: not-allowed;
+        }
+      }
+
+      .last-updated {
+        font-size: 0.9rem;
+        color: var(--text-gray);
+      }
+    }
+  }
+
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 10px;
+  }
+
+  .service-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-header {
+      padding: 10px;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      h3 {
+        margin: 0;
+        color: var(--primary-color);
+        font-size: 0.9rem;
+      }
+
+      .status-badge {
+        padding: 4px 8px;
+        border-radius: 12px;
+        font-size: 0.75rem;
+        color: white;
+        text-transform: capitalize;
+      }
+    }
+
+    .card-body {
+      padding: 5px;
+      flex-grow: 1;
+      font-size: 0.8rem;
+
+      .description {
+        margin: 0 0 15px 0;
+        color: #555;
+        line-height: 1.5;
+      }
+
+      .meta-info {
+        .meta-item {
+          display: flex;
+          margin-bottom: 8px;
+          font-size: 0.8rem;
+
+          .label {
+            font-weight: bold;
+            margin-right: 8px;
+            color: var(--primary-color);
+            min-width: 80px;
+          }
+
+          .assigned-to {
+            color: var(--secondary-color);
+            font-weight: bold;
+          }
+        }
+      }
+    }
+
+    .card-footer {
+      padding: 5px;
+      border-top: 1px solid #eee;
+      display: flex;
+      justify-content: flex-end;
+          gap: 0.2rem;
+
+      .action-button {
+        padding: 5px 5px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: background-color 0.3s;
+       
+ font-size: 12px !important;
+        &.new {
+          background-color: #000000;
+          color: white;
+        }
+
+        &.in-progress, &.reserved {
+          background-color: #2196F3;
+          color: white;
+        }
+
+        &:hover:not(:disabled) {
+          opacity: 0.9;
+        }
+
+        &:disabled {
+          background-color: #9E9E9E;
+          cursor: not-allowed;
+          color: white;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 10px;
+
+    .header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+
+      .refresh-controls {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+
+    .cards-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+.tooltip-container {
+  position: relative;
+  display: inline-block; /* Ensures proper positioning context */
+}
+
+.tooltip-container::after, 
+.tooltip-container::before {
+  position: absolute;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 9999; /* Higher than most elements */
+}
+
+.tooltip-container:hover::after {
+  content: attr(data-tooltip);
+  visibility: visible;
+  opacity: 1;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 12px;
+  background: #333;
+  color: white;
+  border-radius: 4px;
+  font-size: 14px;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  
+  /* Ensure tooltip escapes containers */
+  position: fixed; /* or absolute depending on needs */
+  width: max-content;
+  max-width: 200px;
+}
+
+.tooltip-container:hover::before {
+  content: '';
+  visibility: visible;
+  opacity: 1;
+  position: fixed; /* or absolute */
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 5px;
+  border-style: solid;
+  border-color: #333 transparent transparent transparent;
+  transition: all 0.3s ease;
+}
+  /* Disabled state styling */
+  .action-button.completed {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  
+  .action-button:not(.completed):hover {
+    background: #f0f0f0;
+    transform: translateY(-1px);
+  }

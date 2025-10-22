@@ -1,0 +1,332 @@
+.navigationbox{
+    display: flex;
+}
+
+/* ===== MaterialReactTable Custom Theme ===== */
+/* Apply these styles to your main container */
+
+/* 1. Table Root Container */
+.MuiPaper-root {
+    border-radius: 0px !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+  }
+  
+  /* 2. Table Header */
+  // .MuiTableHead-root {
+  //   background-color: #f8f9fa;
+  // }
+  
+  .MuiTableCell-head {
+    font-weight: 600 !important;
+    font-size: 0.65rem !important;
+    color: #495057 !important;
+  }
+  
+  /* 3. Table Body */
+  .MuiTableBody-root .MuiTableCell-root {
+    font-size: 0.6rem !important;
+    padding: 5px 15px !important;
+    // border-bottom: 1px solid #e9ecef !important;
+  }
+  
+  .MuiTableRow-root:not(.MuiTableRow-head):hover {
+    background-color: #f8f9fa !important;
+  }
+  
+  /* 4. Pagination */
+  .MuiInputLabel-root {
+    font-size: 0.8rem !important;
+  }
+
+  .MuiInput-root-MuiSelect-root{
+    font-size: 0.8rem !important;
+  }
+
+  .css-1mmm5cp-MuiInputBase-root-MuiInput-root-MuiSelect-root
+
+
+  
+  /* 5. Action Buttons */
+  .navigationbox {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+  }
+  
+  .navigationbox button {
+    padding: 6px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+  }
+
+  .navigationbox button:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+  }
+  
+
+    
+  .navigationbox div {
+    cursor:pointer  ;
+    padding: 6px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+  }
+
+  .navigationbox div:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+  }
+  
+  /* 6. Error Banner */
+  .MuiAlert-standardError {
+    margin-bottom: 16px;
+  }
+  
+  /* ===== THEMES ===== */
+  
+  /* Dark Theme */
+  .theme-dark .MuiPaper-root {
+    // background-color: #2d3748 !important;
+    // color: #fff !important;
+    border: none;
+  }
+  
+  .theme-dark .MuiTableHead-root {
+    background-color: #1a202c !important;
+  }
+  
+  .theme-dark .MuiTableCell-root {
+    color: inherit !important;
+    // border-bottom: 1px solid #4a5568 !important;
+  }
+  
+  .theme-dark .MuiTableRow-root:hover {
+    // background-color: #4a5568 !important;
+  }
+  
+  /* Blue Theme */
+  .theme-blue .MuiPaper-root {
+    background-color: #f8fafc !important;
+  }
+  
+  .theme-blue .MuiTableHead-root {
+    background-color: #e6f0ff !important;
+  }
+  
+  .theme-blue .MuiTableCell-head {
+    color: #1e4fa1 !important;
+  }
+  
+  .theme-blue .MuiTableRow-root:hover {
+    background-color: #ebf2ff !important;
+  }
+  
+  /* Green Theme */
+  .theme-green .MuiPaper-root {
+    background-color: #f6ffed !important;
+  }
+  
+  .theme-green .MuiTableHead-root {
+    background-color: #e6f7d7 !important;
+  }
+  
+  .theme-green .MuiTableCell-head {
+    color: #237804 !important;
+  }
+  
+  .theme-green .MuiTableRow-root:hover {
+    background-color: #e6ffc7 !important;
+  }
+
+
+  // Add these responsive styles
+@media (max-width: 768px) {
+  .MuiTableContainer-root {
+    overflow-x: auto;
+    width: 100%;
+  }
+
+  .MuiTableCell-root {
+    padding: 8px !important;
+  }
+
+  .MuiTableHead-root {
+    display: none;
+  }
+
+  .MuiTableBody-root {
+    display: block;
+    width: 100%;
+  }
+
+  .MuiTableRow-root {
+    display: block;
+    margin-bottom: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+
+  .MuiTableCell-root {
+    display: block;
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+    border-bottom: none;
+
+    &::before {
+      content: attr(data-label);
+      position: absolute;
+      left: 8px;
+      width: calc(50% - 16px);
+      padding-right: 8px;
+      text-align: left;
+      font-weight: bold;
+    }
+  }
+
+  .navigationbox {
+    justify-content: flex-end;
+  }
+}
+
+
+.jobCode {
+  grid-column: span 12;
+  // font-family: monospace;
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.jobInfo {
+  grid-column: span 12;
+}
+
+.jobTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.jobDescription {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 4px 0;
+}
+
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 4px;
+  color: var(--text-secondary);
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.375rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.5rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.createdDate {
+  // color: var(--text-secondary);
+  // font-size: 0.875rem;
+}
+   
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.375rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.5rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+
+.statusPending {
+  background-color: var(--status-pending-bg);
+  color: var(--status-pending-text);
+}
+
+.statusInProgress {
+  background-color: var(--status-inprogress-bg);
+  color: var(--status-inprogress-text);
+}
+
+.statusCompleted {
+  background-color: var(--status-completed-bg);
+  color: var(--status-completed-text);
+}
+
+.statusRejected {
+  background-color: var(--status-rejected-bg);
+  color: var(--status-rejected-text);
+}
+
+.statusCancelled {
+  background-color: var(--status-cancelled-bg);
+  color: var(--status--text);
+}
+
+.statusAssigned {
+  background-color: var(--status-assigned-bg);
+  color: var(--status--text);
+}
+
+.statusSubmitted {
+  background-color: var(--status-submitted-bg);
+  color: var(--status-submitted-text);
+}
+
+
+.countBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin-right: 8px;
+}
+
+.complaintBadge {
+  background-color: var(--complaint-bg);
+  color: var(--complaint-text);
+}
+
+.suggestionBadge {
+  background-color: var(--suggestion-bg);
+  color: var(--suggestion-text);
+}
+
+.neutralBadge {
+  background-color: var(--neutral-bg);
+  color: var(--neutral-text);
+}
+
+.metaContainer {
+  grid-column: span 12;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
